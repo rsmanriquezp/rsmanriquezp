@@ -16,16 +16,6 @@ signal processing and computational neuroscience.
 - Mathematical and Computational Modelling
 - Scientific Computing and Data Analysis
 
-## Technical Stack
-
-| Category | Technologies |
-|---|---|
-| Programming | Python, MATLAB, C, C++, Verilog |
-| Machine Learning | PyTorch, TensorFlow, scikit-learn, snnTorch |
-| Scientific Computing | NumPy, SciPy, Pandas, Matplotlib |
-| Signal Processing | torchaudio, Librosa, Praat, Simulink |
-| Development | Jupyter, Git, Linux |
-
 ## Selected Projects
 
 ### Spiking Neural Networks for Rhythm Processing
